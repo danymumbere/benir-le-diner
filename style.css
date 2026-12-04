@@ -43,6 +43,15 @@ body {
   opacity: 0.9;
 }
 
+.pwa-status {
+  font-size: 0.7rem;
+  background: rgba(255,255,255,0.2);
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+}
+
 .app-nav {
   display: flex;
   background: white;
