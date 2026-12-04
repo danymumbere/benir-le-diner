@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danymumbere.github.io/benir-le-diner/sitemap.xml

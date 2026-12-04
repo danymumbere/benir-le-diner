@@ -1,0 +1,73 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bénir le Dîner : Mini-bénédictions &amp; Prières en 3 min</title><meta name="description" content="Générateur local de prières et cartes de table pour jeunes parents. Zéro appli, 100% instantané, partage par lien URL."><meta name="keywords" content="prière, dîner, famille, jeunes parents, bénédiction, couple, maman, table, gratitude"><link rel="canonical" href="https://danymumbere.github.io/benir-le-diner/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Bénir le Dîner : Mini-bénédictions &amp; Prières en 3 min"><meta property="og:description" content="Générateur local de prières et cartes de table pour jeunes parents. Zéro appli, 100% instantané, partage par lien URL."><meta property="og:url" content="https://danymumbere.github.io/benir-le-diner/"><meta property="og:image" content="https://danymumbere.github.io/benir-le-diner/og.svg"><meta property="og:image:alt" content="Bénir le Dîner : Mini-bénédictions &amp; Prières en 3 min"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bénir le Dîner : Mini-bénédictions &amp; Prières en 3 min"><meta name="twitter:description" content="Générateur local de prières et cartes de table pour jeunes parents. Zéro appli, 100% instantané, partage par lien URL."><meta name="twitter:image" content="https://danymumbere.github.io/benir-le-diner/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Bénir le Dîner : Mini-bénédictions & Prières en 3 min","description":"Générateur local de prières et cartes de table pour jeunes parents. Zéro appli, 100% instantané, partage par lien URL.","url":"https://danymumbere.github.io/benir-le-diner/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body>
+  <h1>Bénir le Dîner</h1>
+  <div data-feature="offline-pwa" style="display:none"></div>
+  <p class="subtitle">Petites bénédictions et rituels pour la famille</p>
+
+
+<nav class="app-nav" aria-label="Navigation principale">
+  <button id="nav-generator" class="nav-btn active" data-feature="instant-generator" aria-current="page">Générateur</button>
+  <button id="nav-timer" class="nav-btn" data-feature="timer-3min">Rituel 3 Min</button>
+  <button id="nav-share" class="nav-btn" data-feature="url-sharing">Partager</button>
+  <button id="nav-favorites" class="nav-btn" data-feature="local-storage">Favoris</button>
+</nav>
+
+<main class="app-main" data-feature="mobile-first-ui">
+  <section id="section-generator" class="app-section active" data-feature="instant-generator">
+    <h2>Générateur de bénédiction</h2>
+    <div class="form-group">
+      <label for="context-select">Choisir le ton du moment</label>
+      <select id="context-select" data-feature="context-filters">
+        <option value="all">Tous les tons</option>
+        <option value="gratitude">Gratitude</option>
+        <option value="lacher-prise">Lâcher-prise</option>
+        <option value="couple">Couple & Vie à deux</option>
+        <option value="bebe">Bébé & Famille</option>
+        <option value="fatigue">Fatigue & Douceur</option>
+      </select>
+    </div>
+    <button id="btn-generate" class="primary-btn">Générer la prière du soir</button>
+    <div id="prayer-display" class="card-display" aria-live="polite">
+      Cliquez sur le bouton ci-dessus pour recevoir votre bénédiction.
+    </div>
+    <button id="btn-favorite" class="secondary-btn">Ajouter aux favoris</button>
+  </section>
+
+  <section id="section-timer" class="app-section" data-feature="timer-3min">
+    <h2>Rituel de pause (3 minutes)</h2>
+    <p class="section-desc">Un espace de silence et de respiration avant de commencer le repas.</p>
+    <div id="timer-display" class="timer-display" aria-live="polite">03:00</div>
+    <div class="timer-actions">
+      <button id="btn-start-timer" class="primary-btn">Lancer les 3 minutes</button>
+      <button id="btn-reset-timer" class="secondary-btn">Réinitialiser</button>
+    </div>
+  </section>
+
+  <section id="section-share" class="app-section" data-feature="url-sharing">
+    <h2>Partage et WhatsApp</h2>
+    <div class="form-group">
+      <label for="whatsapp-template-select">Choisir le modèle de message</label>
+      <select id="whatsapp-template-select" data-feature="whatsapp-templates">
+        <option value="mari">Pour mon mari / mon conjoint</option>
+        <option value="famille">Pour le groupe de famille</option>
+        <option value="amies">Pour le groupe de mamans</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="whatsapp-preview">Aperçu du message WhatsApp</label>
+      <textarea id="whatsapp-preview" rows="4" readonly></textarea>
+    </div>
+    <button id="btn-copy-whatsapp" class="primary-btn">Copier pour WhatsApp</button>
+    <div class="form-group share-link-group">
+      <label for="share-url-output">URL encodée</label>
+      <input type="text" id="share-url-output" readonly />
+    </div>
+    <button id="btn-generate-url" class="secondary-btn">Créer le lien partageable</button>
+  </section>
+
+  <section id="section-favorites" class="app-section" data-feature="local-storage">
+    <h2>Mes prières favorites</h2>
+    <ul id="favorites-list" class="favorites-list" aria-label="Liste des prières favorites">
+      <li class="empty-fav">Aucun favori enregistré pour le moment.</li>
+    </ul>
+  </section>
+</main><footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=B%C3%A9nir%20le%20D%C3%AEner%20%3A%20Mini-b%C3%A9n%C3%A9dictions%20%26%20Pri%C3%A8res%20en%203%20min%20https%3A%2F%2Fdanymumbere.github.io%2Fbenir-le-diner%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fbenir-le-diner%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
